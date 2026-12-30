@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css?v=9">
+   <link rel="stylesheet" href="assets/css/order.css?v=1">
+
+   <title>Order | Entoto Crisp</title>
+</head>
+<body>
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html#home" class="nav__logo">
+            <img src="assets/img/logo.svg" alt="Entoto Crisp logo" class="nav__logo-img">
+            Entoto <br> Chicken
+         </a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li class="nav__item"><a href="index.html#home" class="nav__link">HOME</a></li>
+               <li class="nav__item"><a href="index.html#about" class="nav__link">ABOUT US</a></li>
+               <li class="nav__item"><a href="index.html#order" class="nav__link">ORDERS</a></li>
+               <li class="nav__item"><a href="index.html#combo" class="nav__link">COMBO</a></li>
+               <li class="nav__item"><a href="index.html#contact" class="nav__link">CONTACT</a></li>
+               <li class="nav__item"><a href="order.html" class="nav__link active-link">BUY NOW</a></li>
+            </ul>
+
+            <div class="nav__close" id="nav-close">
+               <i class="ri-close-line"></i>
+            </div>
+         </div>
+
+         <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-line"></i>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main buy-main">
+      <!--==================== HERO ====================-->
+      <section class="buy-hero section" id="buy-home">
+         <div class="container buy-hero__container">
+            <div class="buy-hero__content">
+               <span class="buy-eyebrow">HOT &amp; FRESH IN ADDIS ABABA</span>
+               <h1 class="buy-hero__title">Choose Your <span>Entoto</span> Bucket</h1>
+               <p class="buy-hero__desc">Pick your favorite crispy fried chicken, add it to your basket, and we'll fry it fresh and bring it hot to your door.</p>
+               <div class="buy-badges">
+                  <span><i class="ri-flame-line"></i> Fried fresh to order</span>
+                  <span><i class="ri-truck-line"></i> Delivery in 30–40 min</span>
+               </div>
+               <a href="#menu" class="button">Browse the Menu</a>
+            </div>
+
+            <div class="buy-hero__img">
+               <img src="assets/img/home-img.png" alt="Bucket of crispy fried chicken" class="buy-hero__bucket">
+               <img src="assets/img/chicken-dam-1.png" alt="" class="buy-hero__dam buy-hero__dam-1">
+               <img src="assets/img/chicken-dam-2.png" alt="" class="buy-hero__dam buy-hero__dam-2">
+            </div>
+         </div>
+      </section>
+
+      <!--==================== MENU ====================-->
+      <section class="buy-menu section" id="menu">
+         <div class="container">
+            <span class="section__subtitle">Made the Entoto Way</span>
+            <h2 class="section__title">Pick Your <span>Bucket</span></h2>
+
+            <div class="buy-menu__grid">
+               <article class="buy-card">
+                  <div class="buy-card__media">
+                     <img src="assets/img/order-img-1.png" alt="1 Mini Bucket of fried chicken" class="buy-card__img buy-card__img--sm">
+                  </div>
+                  <div class="buy-card__body">
+                     <h3 class="buy-card__title">1 Mini Bucket</h3>
+                     <p class="buy-card__desc">Crispy spiced fried chicken, just enough for one hungry person.</p>
+                     <div class="buy-card__price">750 ETB</div>
+                     <button type="button" class="button buy-card__add" data-add="mini1">Add to order</button>
+                  </div>
+               </article>
+
+               <article class="buy-card buy-card--featured">
+                  <span class="buy-card__tag">MOST POPULAR</span>
+                  <div class="buy-card__media">
+                     <img src="assets/img/order-img-2.png" alt="2 Mini Buckets of fried chicken" class="buy-card__img buy-card__img--lg">
+                  </div>
+                  <div class="buy-card__body">
+                     <h3 class="buy-card__title">2 Mini Bucket</h3>
+                     <p class="buy-card__desc">Double the crunch for two — or one serious chicken lover.</p>
+                     <div class="buy-card__price">1250 ETB</div>
+                     <button type="button" class="button buy-card__add" data-add="mini2">Add to order</button>
+                  </div>
+               </article>
+
+               <article class="buy-card">
+                  <div class="buy-card__media">
+                     <img src="assets/img/combo-img.png" alt="Supreme Combo — three buckets of fried chicken" class="buy-card__img buy-card__img--combo">
+                  </div>
+                  <div class="buy-card__body">
+                     <h3 class="buy-card__title">Supreme Combo</h3>
+                     <p class="buy-card__desc">1kg of crispy fried chicken made for sharing with the whole table.</p>
+                     <div class="buy-card__price">1950 ETB</div>
+                     <button type="button" class="button buy-card__add" data-add="combo">Add to order</button>
+                  </div>
+               </article>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CHECKOUT ====================-->
+      <section class="buy-checkout section" id="checkout">
+         <div class="container">
+            <span class="section__subtitle">Almost There</span>
+            <h2 class="section__title">Complete Your <span>Order</span></h2>
+
+            <div class="buy-checkout__grid" id="buy-checkout-grid">
+               <form class="buy-form" id="buy-form" novalidate>
+                  <h3 class="buy-form__heading">Delivery details</h3>
+
+                  <div class="buy-form__row">
+                     <div class="buy-field">
+                        <label for="buy-name">Full name</label>
+                        <input type="text" id="buy-name" name="name" placeholder="e.g. Abel Bekele" autocomplete="name" required>
+                     </div>
+                     <div class="buy-field">
+                        <label for="buy-phone">Phone number</label>
+                        <input type="tel" id="buy-phone" name="phone" placeholder="09XX XXX XXX" autocomplete="tel" required>
+                     </div>
+                  </div>
+
+                  <div class="buy-form__row">
+                     <div class="buy-field">
+                        <label for="buy-area">Delivery area</label>
+                        <select id="buy-area" name="area" required>
+                           <option value="Bole">Bole</option>
+                           <option value="Hayahulet">Hayahulet</option>
+                           <option value="Kazanchis">Kazanchis</option>
+                           <option value="Piassa">Piassa</option>
+                           <option value="Other">Other</option>
+                        </select>
+                     </div>
+                     <div class="buy-field">
+                        <label for="buy-address">Address / landmark</label>
+                        <input type="text" id="buy-address" name="address" placeholder="Street, building, or landmark" required>
+                     </div>
+                  </div>
+
+                  <div class="buy-field">
+                     <label>Payment method</label>
+                     <div class="buy-payment">
+                        <label class="buy-payment__option">
+                           <input type="radio" name="payment" value="Cash on Delivery" checked>
+                           <span><i class="ri-money-dollar-circle-line"></i> Cash on Delivery</span>
+                        </label>
+                        <label class="buy-payment__option">
+                           <input type="radio" name="payment" value="Telebirr">
+                           <span><i class="ri-smartphone-line"></i> Telebirr</span>
+                        </label>
+                     </div>
+                  </div>
+
+                  <div class="buy-field">
+                     <label for="buy-notes">Notes (optional)</label>
+                     <textarea id="buy-notes" name="notes" rows="3" placeholder="Extra spicy, no onions, call on arrival..."></textarea>
+                  </div>
+
+                  <p class="buy-error" id="buy-error" role="alert" hidden></p>
+               </form>
+
+               <aside class="buy-summary" aria-label="Order summary">
+                  <h3 class="buy-summary__heading">Your basket</h3>
+                  <div class="buy-summary__items" id="buy-summary-items"></div>
+                  <p class="buy-summary__empty" id="buy-summary-empty">Your basket is empty — add a bucket from the menu above.</p>
+
+                  <div class="buy-summary__totals">
+                     <div class="buy-summary__line"><span>Subtotal</span><span id="buy-subtotal">0 ETB</span></div>
+                     <div class="buy-summary__line"><span>Delivery</span><span id="buy-delivery">0 ETB</span></div>
+                     <div class="buy-summary__line buy-summary__line--total"><span>Total</span><span id="buy-total">0 ETB</span></div>
+                  </div>
+
+                  <button type="submit" form="buy-form" class="button buy-submit" id="buy-submit" disabled>Place Order</button>
+                  <p class="buy-summary__note">Free delivery on orders over 2000 ETB.</p>
+               </aside>
+            </div>
+
+            <div class="buy-confirm" id="buy-confirm" hidden>
+               <div class="buy-confirm__icon"><i class="ri-check-line"></i></div>
+               <h3>Order received!</h3>
+               <p class="buy-confirm__text" id="buy-confirm-text"></p>
+               <button type="button" class="button" id="buy-again">Place another order</button>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <div class="footer__content">
+            <a href="index.html#home" class="footer__logo">
+               <img src="assets/img/logo.svg" alt="Entoto Crisp logo" class="footer__logo-img">
+               Entoto <br> Crisp
+            </a>
+         </div>
+
+         <div class="footer__content">
+            <h3 class="footer__title">Social</h3>
+            <div class="footer__social">
+               <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+               <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+               <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+            </div>
+         </div>
+
+         <div class="footer__content">
+            <h3 class="footer__title">Payment methods</h3>
+            <div class="footer__payment">
+               <img src="assets/img/footer-card-1.png" alt="Visa">
+               <img src="assets/img/footer-card-2.png" alt="Mastercard">
+               <img src="assets/img/footer-card-3.png" alt="American Express">
+               <img src="assets/img/footer-card-4.png" alt="PayPal">
+            </div>
+         </div>
+
+         <div class="footer__content">
+            <h3 class="footer__title">Back to the main page</h3>
+            <a href="index.html#home" class="footer__back"><i class="ri-arrow-left-line"></i> Entoto Crisp Home</a>
+         </div>
+      </div>
+
+      <p class="footer__copy">&#169; 2026 Entoto Crisp. All Rights Reserved.</p>
+   </footer>
+
+   <!--=============== ORDER JS ===============-->
+   <script src="assets/js/order.js?v=1"></script>
+</body>
+</html>
